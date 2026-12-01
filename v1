@@ -12,9 +12,9 @@ local CoreGui = game:GetService("CoreGui")
 local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/tlredz/Library/refs/heads/main/redz-V5-remake/main.luau"))()
 
 local Window = redzlib:MakeWindow({
-	Title = "JJ1Block(was inspired from fixblock/fixfox)",
+	Title = "Jj1saken",
 	SubTitle = "by duongjj67",
-	SaveFolder = "JJ1BlockHub"
+	SaveFolder = "JJ1Saken"
 })
 
 local u22
