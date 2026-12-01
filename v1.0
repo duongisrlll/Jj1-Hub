@@ -14,7 +14,7 @@ local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/tlred
 local Window = redzlib:MakeWindow({
 	Title = "Jj1saken",
 	SubTitle = "by duongjj67",
-	SaveFolder = "JJ1Saken"
+	SaveFolder = "JJ1SakenHub"
 })
 
 local u22
